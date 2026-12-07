@@ -6,8 +6,8 @@ technologies:
   - Thermodynamics
   - Vapor-compression refrigeration
 featured: true
-image: /assets/images/radio-machine-cad.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+image: /assets/images/Screenshot 2026-12-07 164334.png
+imagealt: Diagram of the automotive vapor-compression refrigeration cycle
 ---
 
 For my ENGRD 2210 thermodynamics portfolio, I analyzed how switching a car's air-conditioning system refrigerant from R-134a to R-1234yf while maintaining a cooling capacity of 6.50 kW affects performance.
