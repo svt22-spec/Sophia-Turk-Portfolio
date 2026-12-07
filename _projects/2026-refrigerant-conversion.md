@@ -12,4 +12,4 @@ For my ENGRD 2210 thermodynamics portfolio, I analyzed how switching a car's air
 
 Using the given R-1234yf saturation spreadsheet, I calculated the cycle states and compared the results with the given R-134a values. The R-1234yf system required about 14.52% more compressor displacement at the same speed and volumetric efficiency and its cooling COP decreased from 3.63 to 3.29.
 
-[View full analysis PDF here]({{ "/assets/Portfolio.pdf" | relative_url }})
+[View the full handwritten analysis (PDF)]({{ "/assets/thermo-refrigerant-analysis.pdf" | relative_url }})
