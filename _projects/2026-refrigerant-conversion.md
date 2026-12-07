@@ -1,1 +1,13 @@
 
+layout: project
+title: "Automotive A/C Refrigerant Conversion"
+description: "Comparing R-134a and R-1234yf at the same cooling capacity."
+technologies:
+  - Thermodynamics
+  - Vapor-compression refrigeration
+featured: true
+---
+
+For my MAE 2210 thermodynamics portfolio, I analyzed how switching a car's air-conditioning system from R-134a to R-1234yf affects performance while maintaining a cooling capacity of 6.50 kW.
+
+Using the course R-1234yf saturation spreadsheet, I calculated the cycle states and compared the results with the R-134a baseline. The R-1234yf system required about 14.5% more compressor displacement at the same speed and volumetric efficiency, and its cooling COP decreased from 3.63 to 3.29.
