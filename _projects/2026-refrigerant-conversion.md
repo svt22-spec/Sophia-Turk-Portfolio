@@ -6,7 +6,7 @@ technologies:
   - Thermodynamics
   - Vapor-compression refrigeration
 featured: true
-image: /assets/images/Screenshot 2026-12-07 164334.png
+image: /assets/images/Screenshot 2026-12-07 165022.png
 imagealt: Diagram of the automotive vapor-compression refrigeration cycle
 ---
 
