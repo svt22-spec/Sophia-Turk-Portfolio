@@ -5,56 +5,44 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[Download my CV]({{ "/assets/Svt22_Resume.pdf" | relative_url }}) in PDF format.
 
 
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+I am studying Mechanical Engineering at Cornell University. I am looking to minor in Education and in the future either go into the sustainable energy field or teaching.
 
 ---
 
 ## Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  Graduation: May, 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Software:** OnShape  
+- **Programming:** Python, Java  
+- **Tools:** Basic 3D Printing  
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **Pac-Man Game --- Java Programming Project**:  
+  *Game created in IntelliJ as a part of an Object-Oriented Programming Class*  
+  - Developed a graphical Pac-Man game in Java
+  - Wrote, tested, and debugged code while following a structured project specification
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- **Bard College, Seasonal Worker**  
+  June, 2023 to August, 2026  
+  - Submitted facility work orders and inspected campus buildings to identify and document maintenance issues
+  - Maintained worker documentation and responded to phone calls and questions from the campus community
+  - Built teamwork and communication skills as a result of working with a variety of different people =
 
----
 
-## Achievements & Certifications
-- Certification, issuing organization, year  
-
----
-
-## Extracurricular Activities
-- Member of a club or project team  
-
----
-
-## References
-Available upon request.
 
