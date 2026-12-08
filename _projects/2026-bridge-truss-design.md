@@ -5,7 +5,7 @@ description: "Designing a pedestrian bridge for the Ithaca community"
 technologies:
   - Statics and Mechanics of solids
 featured: true
-image: /assets/images/truss-bridge.jpg
+image: /assets/truss-bridge.jpg
 imagealt: Photo of a Pratt truss bridge.
 ---
 
